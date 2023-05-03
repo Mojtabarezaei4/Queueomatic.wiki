@@ -86,14 +86,14 @@ To develop a queue system that can be used for educational purposes or for any o
 
 ### Design patterns and design principles
 
-- Achiving clean architecture by:
+- Achieving Clean Architecture by:
 - Interface segregation principle
 - Single responsibility principle
 - Open-closed principle
 - Common closure principle
 - Dependency Inversion principle
 - REPR Design Pattern (Request-Endpoint-Response)
-  - We use FastEndpoints to achive this pattern.
+  - We use FastEndpoints to achieve this pattern.
 - Unit of Work with Repository Pattern
 
 ## LINKS
