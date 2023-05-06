@@ -17,8 +17,7 @@ To develop a queue system that can be used for educational purposes or for any o
 
   ```csharp
   public class User {
-    [Id]
-    [Email]
+    [Key]
     public string Email { get; set; }
 
     [MaxLength(20)]
