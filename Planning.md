@@ -16,7 +16,7 @@ To develop a queue system that can be used for educational purposes or for any o
 - Data models
 
   ```csharp
-  public class User{
+  public class User {
     [Id]
     [Email]
     public string Email { get; set; }
@@ -30,7 +30,7 @@ To develop a queue system that can be used for educational purposes or for any o
   ```
 
   ```csharp
-  public class Room{
+  public class Room {
     public int Id { get; set; }
 
     [MaxLength(20)]
@@ -43,7 +43,7 @@ To develop a queue system that can be used for educational purposes or for any o
   ```
 
   ```csharp
-  public class Paricipant{
+  public class Paricipant {
     public Guid Id { get; set; }
 
     [MaxLength(20)]
@@ -55,7 +55,7 @@ To develop a queue system that can be used for educational purposes or for any o
   ```
 
   ```csharp
-  public enum Status{
+  public enum Status {
     Idling,
     Waiting,
     Ongoing,
