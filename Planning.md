@@ -31,7 +31,7 @@ To develop a queue system that can be used for educational purposes or for any o
 
   ```csharp
   public class Room{
-    public Guid Id { get; set; }
+    public int Id { get; set; }
 
     [MaxLength(20)]
     public string Name { get; set; }
