@@ -8,6 +8,6 @@
 | `api/rooms/{hashIds}/newParticipant` |     POST      |        -        | `Participant` |  `201, 400`   |             -              |              -               |
 |  `api/rooms/{hashIds}/participants`  |      GET      | `Id: string` |       -       |  `200, 400`   | `IEnumerable<Participant>` |              -               |
 |       `api/participants/{id}`        |      PUT      |   `Id: Guid`    | `Participant` |  `204, 400`   |       `Participant`        | Respective User & Room Owner |
-|       `api/participants/{id}`        |    DELETE     |   `Id: Guid`    | `Participant` |  `204, 400`   |             -              | Respective User & Room Owner |
+|       `api/participants/{id}`        |    DELETE     |   `Id: Guid`    | - |  `204, 400`   |             -              | Respective User & Room Owner |
 |             `api/signup`             |     POST      |        -        |    `User`     |  `201, 400`   |             -              |              -               |
 |             `api/login`              |     POST      |        -        |    `User`     |  `200, 400`   |             -              |              -               |
