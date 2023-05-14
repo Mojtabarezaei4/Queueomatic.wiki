@@ -61,6 +61,24 @@ To develop a queue system that can be used for educational purposes or for any o
   }
   ```
 
+### Endpoint structure
+```shell
+ ├── server
+ │   ├── FirstEndpoint
+ │   │   ├── Request.cs
+ │   │   ├── Response.cs
+ │   │   ├── Endpoint.cs
+ │   │   ├── Mapper.cs
+ │   │   ├── Validator.cs
+ │   ├── SecondEndpoint
+ │   │   ├── Request.cs
+ │   │   ├── Response.cs
+ │   │   ├── Endpoint.cs
+ │   │   ├── Mapper.cs
+ │   │   ├── Validator.cs
+ │   ├── Program.cs
+ ```
+
 ### Example
 
 <hr>
