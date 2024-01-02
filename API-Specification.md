@@ -12,3 +12,4 @@
 |       `api/participants/{id}`       |    DELETE     |   `Id: Guid`    |       -       |        -        |  `204, 400`   |             -              | Respective User & Room Owner |
 |            `api/signup`             |     POST      |        -        |  `SignupDto`  |        -        |  `201, 400`   |             -              |              -               |
 |             `api/login`             |     POST      |        -        |  `LoginDto`   |        -        |  `200, 400`   |             -              |              -               |
+|             `api/user/username`             |     POST      |      -         |  `Username: string`   |        -        |  `200, 400, 404`   |             `UserName: string` |              Respective User   |
